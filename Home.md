@@ -1,3 +1,3 @@
 Let's simplify your course selection choices by analyzing the DTU course base. We hope to give DTU students a better (and visually stimulating) overview of relevant courses. Simultaneously, new things about DTU courses such as their relationships, objectives of each department and much more.
 
-To view the whole analysis including the scripts and outcomes you can view the [explainer notebook in jupyter nbviewer](http://nbviewer.jupyter.org/github/Sam1511/Social_Graph_Project_Final_2016/blob/master/explainer_notebook-Final.ipynb).
+To view the whole analysis including the scripts and outcomes you can view the [explainer notebook in jupyter nbviewer](http://nbviewer.jupyter.org/github/admemoriamgrandpa/flexing_network_science/blob/master/explainer_notebook-Final.ipynb).
